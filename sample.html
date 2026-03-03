@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Interactive webpage </title>
+<style>
+button{
+	background-color:#4CAF50;
+	color:white;
+	padding:10px 20px;
+	border:none;
+	border-radius:4px;
+	cursor:pointer;}
+input(type=text){
+	padding:10px;
+	border:1px solid#ccc;
+	border-radius:4px;
+	box-sizing:border-box;}
+</style>
+</head>
+<body>
+<h1>welcome to my interactive webpage  </h1>
+<p>click the button below to see a message : </p>
+<button onclick="alert("hello world : ")">click me </button>
+<form>
+<label for="name">enter your name : </label>
+<input type="text" id="name" name="name"><br><br>
+<button onclick="alert("hello" + document.getElementById('name'.value)">say hello</button>
+</form>
+</body>
+</html>
